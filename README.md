@@ -1,20 +1,22 @@
 # Hi, I'm 369isme 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=AI+Maker;Building+AI+and+whatever+comes+next;Ideas+into+software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=I+build+AI+that+does+real+work;From+a+single+idea+to+software+people+use;Agents%2C+apps%2C+automation+%E2%80%94+and+whatever%27s+next)](https://git.io/typing-svg)
 
 ## 🤖 About Me
 
-- 🧠 AI maker — I build AI, AI agents, and all kinds of useful things
-- 🔭 Currently making AI tools, agents, automation, apps, and experiments — on desktop and beyond
-- 🌱 Always exploring — new ideas, new projects, whatever comes next
-- 💡 I turn ideas into software people can actually use
+I'm a maker at heart — I turn curiosity into working software. My playground is AI: agents that plan, remember, and get things done; tools that tame dozens of AI accounts at once; and automation that turns hours of manual work into a single click. But I don't stop at AI — if an idea is useful, fun, or just plain interesting, I'll build it.
+
+- 🧠 Building AI agents that plan, use tools, and finish real tasks — not demos
+- 🌐 Multi-AI systems: one place, many models, zero chaos
+- ⚡ Automation that turns long, boring work into one click
+- 🌱 Always exploring — new models, new ideas, new projects
 
 ## 🛠️ What I Make
 
-- **AI & AI Agents** — agents that plan, use tools, and finish real tasks
-- **Multi-AI Tools** — one place to control many AI accounts and models
-- **Automation & Video Tools** — from long videos to short clips, posted automatically
-- **Apps & Experiments** — Windows apps, web tools, and whatever I feel like building
+- **AI & AI Agents** — agents that think, plan, and work for you around the clock
+- **Multi-AI Tools** — one command center for many AI accounts and models
+- **Automation & Video Tools** — long videos in, short clips out, posted automatically
+- **Apps & Experiments** — Windows apps, web tools, and whatever sparks my curiosity
 
 ## 🧰 Tech Stack
 
@@ -34,7 +36,7 @@
 | Project | What it does |
 |---|---|
 | **[AkunHub](https://github.com/369isme/AkunHub)** | All Accounts, One Place — manage many Muse AI accounts, each with its own session |
-| **MAAM** | Muse AI Account Manager — multi-AI control center |
+| **MAAM** | Muse AI Account Manager — multi-AI control center with real quota and group chat |
 | **Auto-Clip + Auto-Post** | AI agent that turns long videos into short clips and posts them |
 | **makefun-news-image** | News image generator experiments |
 
@@ -49,4 +51,4 @@
 - GitHub: https://github.com/369isme
 
 ---
-*Making AI and whatever comes next, one project at a time.*
+*If it can be imagined, it can be built — one project at a time.*
