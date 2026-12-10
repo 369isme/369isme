@@ -1,22 +1,26 @@
 # Hi, I'm 369isme 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=I+build+AI+that+does+real+work;From+a+single+idea+to+software+people+use;Agents%2C+apps%2C+automation+%E2%80%94+and+whatever%27s+next)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=I+build+AI+that+works+while+you+sleep;From+a+wild+idea+to+working+software;Agents%2C+automation+%26+beyond)](https://git.io/typing-svg)
 
 ## 🤖 About Me
 
-I'm a maker at heart — I turn curiosity into working software. My playground is AI: agents that plan, remember, and get things done; tools that tame dozens of AI accounts at once; and automation that turns hours of manual work into a single click. But I don't stop at AI — if an idea is useful, fun, or just plain interesting, I'll build it.
+I'm a builder who can't leave a good idea alone. It usually starts the same way — a problem that annoys me, a workflow that wastes hours, or a "what if" that won't leave my head — and it ends the same way too: as working software.
 
-- 🧠 Building AI agents that plan, use tools, and finish real tasks — not demos
-- 🌐 Multi-AI systems: one place, many models, zero chaos
-- ⚡ Automation that turns long, boring work into one click
-- 🌱 Always exploring — new models, new ideas, new projects
+These days my obsession is AI. Not AI as a demo, but AI as a workforce: agents that plan their own steps, juggle tools, remember context, and finish real jobs while I sleep. I build the systems around them — the command centers, the account managers, the automation that ties it all together — so a dozen AIs can work as one team instead of a dozen open tabs.
+
+And honestly? I don't stop at AI. If something is useful, clever, or just plain fun to build, it's on the table. Windows apps, web tools, video machines, experiments nobody asked for — if it can be imagined, I'll try to build it.
+
+- 🧠 **AI agents that do real work** — planning, tool-using, and finishing tasks end to end
+- 🌐 **Multi-AI orchestration** — many accounts, many models, one calm control room
+- ⚡ **Automation that deletes boring work** — hours of clicking, compressed into one action
+- 🚀 **Whatever's next** — new models, new ideas, new projects always brewing
 
 ## 🛠️ What I Make
 
-- **AI & AI Agents** — agents that think, plan, and work for you around the clock
-- **Multi-AI Tools** — one command center for many AI accounts and models
-- **Automation & Video Tools** — long videos in, short clips out, posted automatically
-- **Apps & Experiments** — Windows apps, web tools, and whatever sparks my curiosity
+- **AI & AI Agents** — digital teammates that work around the clock
+- **Multi-AI Tools** — one place to command many AI accounts and models
+- **Automation & Video Tools** — long videos in, short clips out, posted while you sleep
+- **Apps & Experiments** — desktop apps, web tools, and ideas too interesting to ignore
 
 ## 🧰 Tech Stack
 
