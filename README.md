@@ -4,7 +4,7 @@
 
 ## 🤖 About Me
 
-I'm a developer, coder, and maker who can't leave a good idea alone. It usually starts the same way — a problem that annoys me, a workflow that wastes hours, or a "what if" that won't leave my head — and it ends the same way too: as working software.
+I'm a developer, coder, and maker — and a quantum developer at heart — who can't leave a good idea alone. It usually starts the same way — a problem that annoys me, a workflow that wastes hours, or a "what if" that won't leave my head — and it ends the same way too: as working software.
 
 These days my obsession is AI. Not AI as a demo, but AI as a workforce: agents that plan their own steps, juggle tools, remember context, and finish real jobs while I sleep. I build the systems around them — the command centers, the account managers, the automation that ties it all together — so a dozen AIs can work as one team instead of a dozen open tabs.
 
