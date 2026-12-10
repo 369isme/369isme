@@ -1,20 +1,20 @@
 # Hi, I'm 369isme 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=AI+Developer+%26+AI+Agent+Builder;Building+AI+agents+that+do+real+work;Multi-AI+orchestration+%26+automation)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=AI+Maker;Building+AI+and+whatever+comes+next;Ideas+into+software)](https://git.io/typing-svg)
 
 ## 🤖 About Me
 
-- 🧠 AI developer & AI agent builder — I design agents that plan, use tools, and finish real tasks
-- 🔭 Currently building multi-AI systems, automation, and useful software — on desktop and beyond
-- 🌱 Learning and experimenting across AI, agents, and automation — new projects coming soon
+- 🧠 AI maker — I build AI, AI agents, and all kinds of useful things
+- 🔭 Currently making AI tools, agents, automation, apps, and experiments — on desktop and beyond
+- 🌱 Always exploring — new ideas, new projects, whatever comes next
 - 💡 I turn ideas into software people can actually use
 
-## 🛠️ What I Build
+## 🛠️ What I Make
 
-- **AI Agents** — agents that work with multiple AIs, manage accounts, and automate workflows
+- **AI & AI Agents** — agents that plan, use tools, and finish real tasks
 - **Multi-AI Tools** — one place to control many AI accounts and models
-- **Automation** — from long videos to short clips, posted automatically
-- **Desktop Apps** — Windows apps with a Chrome-like experience, built with Electron
+- **Automation & Video Tools** — from long videos to short clips, posted automatically
+- **Apps & Experiments** — Windows apps, web tools, and whatever I feel like building
 
 ## 🧰 Tech Stack
 
@@ -34,7 +34,7 @@
 | Project | What it does |
 |---|---|
 | **[AkunHub](https://github.com/369isme/AkunHub)** | All Accounts, One Place — manage many Muse AI accounts, each with its own session |
-| **MAAM** | Muse AI Account Manager — multi-AI control center with real quota and group chat |
+| **MAAM** | Muse AI Account Manager — multi-AI control center |
 | **Auto-Clip + Auto-Post** | AI agent that turns long videos into short clips and posts them |
 | **makefun-news-image** | News image generator experiments |
 
@@ -49,4 +49,4 @@
 - GitHub: https://github.com/369isme
 
 ---
-*Building AI agents and useful tools, one project at a time.*
+*Making AI and whatever comes next, one project at a time.*
