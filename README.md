@@ -1,6 +1,22 @@
-# Hi, I'm 369isme 👋
+<p align="center">
+  <a href="https://github.com/369isme">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=200&section=header&text=369isme&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="369isme" />
+  </a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=I+build+AI+that+works+while+you+sleep;From+a+wild+idea+to+working+software;Developer+%26+coder+of+agents%2C+apps+%26+beyond)](https://git.io/typing-svg)
+<h1 align="center">Hi, I'm 369isme 👋</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=I+build+AI+that+works+while+you+sleep;From+a+wild+idea+to+working+software;Developer+%26+coder+of+agents%2C+apps+%26+beyond" alt="Typing SVG" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/369isme?label=Followers&style=social" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/369isme/AkunHub?style=social" alt="AkunHub stars" />
+  <img src="https://komarev.com/ghpvc/?username=369isme&color=58A6FF&style=flat" alt="Profile views" />
+</p>
+
+---
 
 ## 🤖 About Me
 
@@ -15,6 +31,8 @@ And honestly? I don't stop at AI. If something is useful, clever, or just plain 
 - ⚡ **Automation that deletes boring work** — hours of clicking, compressed into one action
 - 🚀 **Whatever's next** — new models, new ideas, new projects always brewing
 
+---
+
 ## 🛠️ What I Make
 
 - **AI & AI Agents** — digital teammates that work around the clock
@@ -24,18 +42,36 @@ And honestly? I don't stop at AI. If something is useful, clever, or just plain 
 - **Quantum Computing** — exploring qubits, superposition, and the next frontier of computing
 - **Quantum Computers** — building and exploring the machines of the next frontier
 
-## 🧰 Tech Stack
+---
+
+<details open>
+<summary><h2>🧰 Tech Stack</h2></summary>
+
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frameworks & Runtime
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### AI & Automation
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+### Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</details>
+
+---
 
 ## 📌 Featured Projects
 
@@ -46,11 +82,30 @@ And honestly? I don't stop at AI. If something is useful, clever, or just plain 
 | **Auto-Clip + Auto-Post** | AI agent that turns long videos into short clips and posts them |
 | **makefun-news-image** | News image generator experiments |
 
-## 📈 GitHub Stats
+<p align="center">
+  <a href="https://github.com/369isme/AkunHub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=369isme&repo=AkunHub&theme=tokyonight&hide_border=true" alt="AkunHub" /></a>
+  <a href="https://github.com/369isme/makefun-news-image-20261205"><img src="https://github-readme-stats.vercel.app/api/pin/?username=369isme&repo=makefun-news-image-20261205&theme=tokyonight&hide_border=true" alt="makefun-news-image-20261205" /></a>
+</p>
+
+---
+
+<details open>
+<summary><h2>📈 GitHub Stats</h2></summary>
 
 ![369isme's GitHub stats](https://github-readme-stats.vercel.app/api?username=369isme&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=369isme&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=369isme&theme=tokyonight)
+
+</details>
+
+<details open>
+<summary><h2>🏆 GitHub Trophies</h2></summary>
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=369isme&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+
+</details>
+
+---
 
 ## 📫 Connect
 
