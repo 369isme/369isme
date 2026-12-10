@@ -1,25 +1,29 @@
 # Hi, I'm 369isme 👋
 
-Building tools that make managing many AI accounts simple.
+Indonesian builder — I turn ideas into useful software.
 
-## 🚀 What I'm building
+## 🛠️ What I build
 
-**[AkunHub](https://github.com/369isme/AkunHub)** — All Accounts, One Place
-Windows desktop app (Electron) to manage many Muse AI accounts in one place, each with its own separate login session, Chrome-like tabs, per-account proxy, and one-click auto-update via GitHub Releases.
-
-## 🛠️ Tech I use
-
-JavaScript · Electron · Node.js · Python · HTML/CSS · GitHub Actions
+Windows desktop apps, AI tools, and automation — from multi-account managers to video tools and creative projects.
 
 ## 📌 Projects
 
-- **AkunHub** — Multi-account manager for Muse AI (Windows)
+- **AkunHub** — All Accounts, One Place (Windows, Electron)
 - **MAAM** — Muse AI Account Manager, multi-AI control center
-- **Auto-Clip + Auto-Post** — Turn long videos into short clips and post to social media
+- **Auto-Clip + Auto-Post** — Turn long videos into short clips for social media
+- **makefun-news-image** — News image generator experiments
+
+## 🌱 Currently exploring
+
+New tools and experiments — more projects coming soon.
+
+## 🧰 Tech I use
+
+JavaScript · Electron · Node.js · Python · HTML/CSS · GitHub Actions
 
 ## 📈 GitHub Stats
 
 ![369isme's GitHub stats](https://github-readme-stats.vercel.app/api?username=369isme&show_icons=true&theme=dark)
 
 ---
-*Currently focused on AkunHub — making multi-account AI management simple, safe, and automatic.*
+*Building one useful tool at a time.*
