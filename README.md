@@ -107,9 +107,12 @@ And honestly? I don't stop at AI. If something is useful, clever, or just plain 
 
 ---
 
+## GitHub Activity
+
+![369isme's GitHub Activity Graph](https://ghchart.rshah.org/7c3aed/369isme)
 ## 📫 Connect
-
 - GitHub: https://github.com/369isme
-
 ---
+![Neon footer](https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:7c3aed&height=120&section=footer)
+
 *If it can be imagined, it can be built — one project at a time.*
