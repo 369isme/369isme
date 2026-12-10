@@ -21,6 +21,8 @@ And honestly? I don't stop at AI. If something is useful, clever, or just plain 
 - **Multi-AI Tools** — one place to command many AI accounts and models
 - **Automation & Video Tools** — long videos in, short clips out, posted while you sleep
 - **Apps & Experiments** — desktop apps, web tools, and ideas too interesting to ignore
+- **Quantum Computing** — exploring qubits, superposition, and the next frontier of computing
+- **Quantum Computers** — building and exploring the machines of the next frontier
 
 ## 🧰 Tech Stack
 
